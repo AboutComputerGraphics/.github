@@ -21,6 +21,6 @@
 
 ## 相关专题
 
-[游戏开发实验与跨领域示例](https://github.com/Game-Challenge) · [跨引擎游戏开发与完整作品](https://github.com/AboutGame) · [Unity 总目录与通用组件](https://github.com/AboutUnity) · [C++ 组件与实践](https://github.com/AboutCPP) · [Git 与 GitHub 实践](https://github.com/AboutGitPersonal) · [桌面软件与实用工具](https://github.com/AboutToy)
+[游戏开发实验室](https://github.com/Game-Challenge) · [跨引擎游戏开发与完整作品](https://github.com/AboutGame) · [Unity 总目录与通用组件](https://github.com/AboutUnity) · [C++ 组件与实践](https://github.com/AboutCPP) · [Git 与 GitHub 实践](https://github.com/AboutGitPersonal) · [桌面与实用工具](https://github.com/AboutToy)
 
 [查看全部仓库](https://github.com/orgs/AboutComputerGraphics/repositories)
