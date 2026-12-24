@@ -4,6 +4,9 @@
 
 ## 项目入口
 
+- [FastNoiseLite](https://github.com/AboutComputerGraphics/FastNoiseLite) 提供多语言噪声生成算法。
+
+
 - [AboutGameEngineGraphics](https://github.com/AboutComputerGraphics/AboutGameEngineGraphics)
 - [AndroidRenderer](https://github.com/AboutComputerGraphics/AndroidRenderer)
 - [astc-encoder](https://github.com/AboutComputerGraphics/astc-encoder)
