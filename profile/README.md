@@ -9,7 +9,7 @@
 
 - [AboutGameEngineGraphics](https://github.com/AboutComputerGraphics/AboutGameEngineGraphics)
 - [AndroidRenderer](https://github.com/AboutComputerGraphics/AndroidRenderer)
-- [astc-encoder](https://github.com/AboutComputerGraphics/astc-encoder)
+- [astc-encoder](https://github.com/AboutComputerGraphics/astc-encoder) · [SIMD 解码实验分支](https://github.com/AboutComputerGraphics/astc-encoder/tree/variants/decompressor)
 - [DiligentEngine](https://github.com/AboutComputerGraphics/DiligentEngine)
 - [dxbc_reader](https://github.com/AboutComputerGraphics/dxbc_reader)
 - [glm](https://github.com/AboutComputerGraphics/glm)
